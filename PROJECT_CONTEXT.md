@@ -206,6 +206,33 @@ The TFB API Explorer pages (CardholdersPage, CardsPage, LocationsPage, etc.) wer
 - `supabase/functions/tfb-proxy/index.ts` — deployed proxy
 The explorer pages could be rebuilt from these in ~30 minutes if needed.
 
+#### GitHub archive — TFB API Explorer
+- **Repository:** `fished43-hub/apitest` (private) — https://github.com/fished43-hub/apitest
+- **Repo ID:** 1217499197 — created 2026-04-22, TypeScript
+- **Status:** The repo was later reused and overwritten with the NEXUS Portal files (Session 3 pushes). The **original explorer code lives in the initial commit** `1fb9519dbe` and can be restored at any time.
+
+Explorer source files recoverable from commit `1fb9519dbe`:
+
+| File | Description |
+|------|-------------|
+| `src/pages/LoginPage.tsx` | Token auth screen |
+| `src/pages/DashboardPage.tsx` | Summary tiles (cardholders, cards, locations, etc.) |
+| `src/pages/CardholdersPage.tsx` | Full CRUD cardholder list + forms |
+| `src/pages/CardsPage.tsx` | Full CRUD card list + issue form |
+| `src/pages/LocationsPage.tsx` | Full CRUD locations |
+| `src/pages/ResourceGroupsPage.tsx` | Full CRUD resource groups (filtered by location) |
+| `src/pages/ResourcesPage.tsx` | Full CRUD resources (filtered by resource group) |
+| `src/pages/CardAttemptsPage.tsx` | POST auth attempt form + read-only results log |
+| `src/pages/APILogsPage.tsx` | Client-side log of every API call this session |
+| `src/pages/StressTestPage.tsx` | 21-step automated CRUD stress test runner |
+| `src/api/client.ts` | Proxy-routed API client (same file carried forward) |
+| `src/api/types.ts` | TypeScript types (same file carried forward) |
+| `src/components/Sidebar.tsx` | Explorer sidebar nav |
+| `src/components/ui.tsx` | Shared UI primitives for the explorer |
+| `supabase/functions/tfb-proxy/index.ts` | Edge Function proxy (same, still deployed) |
+
+To resurrect the explorer: clone `fished43-hub/apitest`, checkout commit `1fb9519dbe`, and run `npm install && npm run dev`.
+
 ### 2026-04-28 — Session 3
 **NEXUS Portal — Epic 1 shell built**
 
